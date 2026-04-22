@@ -1,0 +1,21 @@
+{
+  "name": "5-step-funnel",
+  "version": "1.0.0",
+  "description": "A 5-step funnel for fitness programs",
+  "type": "module",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build step required for static site'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "funnel",
+    "fitness",
+    "landing-page"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
